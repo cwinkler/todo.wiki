@@ -14,3 +14,5 @@ erDiagram
     ORDER ||--|{ LINE-ITEM : contains
     CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
 ```
+
+[see here](https://github.com/cwinkler/todo/blob/master/app/Console/Kernel.php#L15-L17)
